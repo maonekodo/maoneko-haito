@@ -149,6 +149,33 @@ cover:
 
 ---
 
+## リベシティが気になる人へ
+
+私は、リベシティでお金の勉強を続けています。
+
+いきなり会費を払うのはちょっと、という人は、まず本からがいいかも？
+
+私は先に入会したので、本は持っていないのですが😂
+
+基本の考え方が一冊にまとまっているのが、**『お金の大学』** だそうです📚
+
+※アフィリエイトリンクです
+
+<!-- START MoshimoAffiliateEasyLink -->
+<script type="text/javascript">
+(function(b,c,f,g,a,d,e){b.MoshimoAffiliateObject=a;
+b[a]=b[a]||function(){arguments.currentScript=c.currentScript
+||c.scripts[c.scripts.length-2];(b[a].q=b[a].q||[]).push(arguments)};
+c.getElementById(a)||(d=c.createElement(f),d.src=g,
+d.id=a,e=c.getElementsByTagName("body")[0],e.appendChild(d))})
+(window,document,"script","//dn.msmstatic.com/site/cardlink/bundle.js?20220329","msmaflink");
+msmaflink({"n":"改訂版　本当の自由を手に入れる　お金の大学","b":"","t":"","d":"https:\/\/thumbnail.image.rakuten.co.jp","c_p":"\/@0_mall\/book\/cabinet\/3780","p":["\/9784023323780_1_5.jpg","\/9784023323780_2_4.jpg","\/9784023323780_3_3.jpg"],"u":{"u":"https:\/\/item.rakuten.co.jp\/book\/18041936\/","t":"rakuten","r_v":""},"v":"2.1","b_l":[{"id":2,"u_tx":"楽天市場で見る","u_bc":"#f76956","u_url":"https:\/\/item.rakuten.co.jp\/book\/18041936\/","a_id":5864703,"p_id":54,"pl_id":27059,"pc_id":54,"s_n":"rakuten","u_so":1},{"id":4,"u_tx":"Amazonで見る","u_bc":"#f79256","u_url":"https:\/\/www.amazon.co.jp\/s\/ref=nb_sb_noss_1?__mk_ja_JP=%E3%82%AB%E3%82%BF%E3%82%AB%E3%83%8A&url=search-alias%3Daps&field-keywords=%E6%94%B9%E8%A8%82%E7%89%88%E3%80%80%E6%9C%AC%E5%BD%93%E3%81%AE%E8%87%AA%E7%94%B1%E3%82%92%E6%89%8B%E3%81%AB%E5%85%A5%E3%82%8C%E3%82%8B%E3%80%80%E3%81%8A%E9%87%91%E3%81%AE%E5%A4%A7%E5%AD%A6%20%5B%20%E4%B8%A1%EF%BC%A0%E3%83%AA%E3%83%99%E5%A4%A7%E5%AD%A6%E9%95%B7%20%5D","a_id":5890293,"p_id":170,"pl_id":27060,"pc_id":185,"s_n":"amazon","u_so":2},{"id":5,"u_tx":"Yahoo!ショッピングで見る","u_bc":"#66a7ff","u_url":"https:\/\/shopping.yahoo.co.jp\/search?first=1&p=%E6%94%B9%E8%A8%82%E7%89%88%E3%80%80%E6%9C%AC%E5%BD%93%E3%81%AE%E8%87%AA%E7%94%B1%E3%82%92%E6%89%8B%E3%81%AB%E5%85%A5%E3%82%8C%E3%82%8B%E3%80%80%E3%81%8A%E9%87%91%E3%81%AE%E5%A4%A7%E5%AD%A6%20%5B%20%E4%B8%A1%EF%BC%A0%E3%83%AA%E3%83%99%E5%A4%A7%E5%AD%A6%E9%95%B7%20%5D","a_id":5890294,"p_id":1225,"pl_id":27061,"pc_id":1925,"s_n":"yahoo","u_so":3}],"eid":"yEOTz","s":"l"});
+</script>
+<div id="msmaflink-yEOTz">リンク</div>
+<!-- MoshimoAffiliateEasyLink END -->
+
+---
+
 ## そして今、高配当株へ
 
 ここまでは**インデックス（オルカン）だけ**です。
