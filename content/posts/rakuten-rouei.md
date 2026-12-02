@@ -54,7 +54,7 @@ cover:
 
 氏名や住所、出金先の口座は含まれていません。
 
-{{< voice c="maoneko" side="right" >}}軽症組…とはいえ、ログインIDが外に出流のは気になる{{< /voice >}}
+{{< voice c="maoneko" side="right" >}}軽症組…とはいえ、ログインIDが外に出るのは気になる{{< /voice >}}
 
 ログインIDだけでは、ログインはできません。
 
