@@ -18,6 +18,18 @@ ShowBreadCrumbs: false
 そこで、愛猫代とマウントレーニアを賄うためにはと考えたのが  
 **高配当株**でした。
 
+📝 週ごとの記録は、noteの「[レーニア週記](https://note.com/magic_dietes5599/m/md930db6f25c6)」に書いています。
+
+配当のことや日々の気づきは、XとInstagramでも発信しています。
+
+- 🐦 [X（@maoneko_haito）](https://x.com/maoneko_haito)
+- 📸 [Instagram（@maoneko_haito）](https://www.instagram.com/maoneko_haito/)
+
+🐈 猫のブログもやっています。
+
+- [ズボラ猫暮らし。](https://zubora-neko.com/)（猫グッズと、ズボラな猫の世話）
+- [ケガネコ記録](https://mao-cat.net/)（まお君の足のケガと、毎日の記録）
+
 ---
 
 ## 元MMO重課金・火力厨
