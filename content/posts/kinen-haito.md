@@ -99,7 +99,7 @@ cover:
 
 **2.38%ぶん下がる**ことになります。
 
-{{< voice c="maoneko" side="right" >}}最初に見た数字、半分くらいは今年だけのやつね{{< /voice >}}
+{{< voice c="maoneko" side="right" >}}最初に見た数字、4割くらいは今年だけのやつね{{< /voice >}}
 
 ![グラフの一部が「今年だけ」と書かれた箱になっているのを見て驚くまおねこ](/images/posts/kinen-haito-02-graph.jpg)
 
