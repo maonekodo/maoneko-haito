@@ -9,16 +9,19 @@ ShowBreadCrumbs: false
 
 <div class="altitude">
   <div class="altitude__label">年間配当（税引後）</div>
-  <div class="altitude__value">0円</div>
-  <div class="altitude__bar"><div class="altitude__fill" style="width:0%"></div></div>
-  <div class="altitude__label" style="margin-top:8px">標高ゼロ地点／登山口</div>
+  <div class="altitude__value">422円</div>
+  <div class="altitude__bar"><div class="altitude__fill" style="width:4%"></div></div>
+  <div class="altitude__label" style="margin-top:8px">一合目（1万円）まで あと9,578円</div>
+  <div class="altitude__label" style="margin-top:16px">これまでに受け取った配当（合計・税引後）</div>
+  <div class="altitude__value">422円</div>
 </div>
 
 ## 記録
 
-| 時期 | 年間配当 | ひとこと |
-|---|---|---|
-| 2026年10月 | 0円 | 登山口に立ちました |
+| 時期 | 年間配当 | 合計 | ひとこと |
+|---|---|---|---|
+| 2026年10月 | 0円 | 0円 | 登山口に立ちました |
+| 2026年12月 | 422円 | 422円 | 初めての配当が入りました |
 
 ---
 
