@@ -135,6 +135,10 @@ NISA口座を開いて、クレカ積立を始めて、証券会社を移して�
 
 👉 [貯蓄ゼロから2年で200万円｜知った順にやっただけの記録](/posts/zero-kara-200man/)
 
+ゲームで身についたことは、noteにまとめました。
+
+<iframe class="note-embed" src="https://note.com/embed/notes/n1a9c1e427cf5" style="border: 0; display: block; max-width: 99%; width: 494px; padding: 0px; margin: 10px 0px; position: static; visibility: visible;" height="400"></iframe><script async src="https://note.com/scripts/embed.js" charset="utf-8"></script>
+
 ---
 
 ## ご注意
